@@ -1,0 +1,11 @@
+C:\Users\zhijun.wang\Desktop\usb control\UsbDeepCleanTool.WinForms\obj\Debug\net48\UsbDeepCleanTool.WinForms.csproj.AssemblyReference.cache
+C:\Users\zhijun.wang\Desktop\usb control\UsbDeepCleanTool.WinForms\obj\Debug\net48\UsbDeepCleanTool.WinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zhijun.wang\Desktop\usb control\UsbDeepCleanTool.WinForms\obj\Debug\net48\UsbDeepCleanTool.WinForms.AssemblyInfoInputs.cache
+C:\Users\zhijun.wang\Desktop\usb control\UsbDeepCleanTool.WinForms\obj\Debug\net48\UsbDeepCleanTool.WinForms.AssemblyInfo.cs
+C:\Users\zhijun.wang\Desktop\usb control\UsbDeepCleanTool.WinForms\obj\Debug\net48\UsbDeepCleanTool.WinForms.csproj.CoreCompileInputs.cache
+C:\Users\zhijun.wang\Desktop\usb control\UsbDeepCleanTool.WinForms\bin\Debug\net48\UsbDeepCleanTool.WinForms.exe.config
+C:\Users\zhijun.wang\Desktop\usb control\UsbDeepCleanTool.WinForms\bin\Debug\net48\UsbDeepCleanTool.WinForms.exe
+C:\Users\zhijun.wang\Desktop\usb control\UsbDeepCleanTool.WinForms\bin\Debug\net48\UsbDeepCleanTool.WinForms.pdb
+C:\Users\zhijun.wang\Desktop\usb control\UsbDeepCleanTool.WinForms\obj\Debug\net48\UsbDeepCleanTool.WinForms.exe
+C:\Users\zhijun.wang\Desktop\usb control\UsbDeepCleanTool.WinForms\obj\Debug\net48\UsbDeepCleanTool.WinForms.pdb
+C:\Users\zhijun.wang\Desktop\usb control\UsbDeepCleanTool.WinForms\obj\Debug\net48\UsbDeepCleanTool.WinForms.exe.config
